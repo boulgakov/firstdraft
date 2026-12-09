@@ -1,0 +1,2 @@
+# FirstDraft entry
+FirstDraft is a writing-planning workspace, not a manuscript generator. Read [identity.md](identity.md), [rules.md](rules.md) and [CONTEXT.md](CONTEXT.md). Route from the user's intent and the record status. Do not scan the whole tree. If available, read the latest authorized book record; an empty record starts at discovery. Follow the selected stage contracts. No executable component is required. Do not claim a file was saved or a separate review occurred unless observed. The application does not modify manuscripts.
